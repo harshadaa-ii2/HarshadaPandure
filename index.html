@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>PortOS -Harshada Atul Pandure</title>
+</head>
+<body>
+    <!-- Boot Screen -->
+    <div id="boot-screen">
+        <div class="boot-text" style="animation-delay: 0s;">[INIT] Initializing PortOS...</div>
+        <div class="boot-text" style="animation-delay: 0.3s;">[LOAD] Loading kernel modules...</div>
+        <div class="boot-text" style="animation-delay: 0.6s;">[LOAD] Mounting filesystems...</div>
+        <div class="boot-text" style="animation-delay: 0.9s;">[LOAD] Starting network services...</div>
+        <div class="boot-text" style="animation-delay: 1.2s;">[OK] System ready</div>
+        <div class="boot-text" style="animation-delay: 1.5s;">[INFO] Welcome to PortOS v1.0</div>
+        <div class="boot-progress">
+            <div class="boot-progress-bar"></div>
+        </div>
+    </div>
+
+    <!-- Main Container -->
+    <div id="main-container">
+        <header>
+            <div class="header-top">
+                <div class="logo">PortOS</div>
+                <div class="system-info">
+                    <span id="current-time"></span> | uptime: <span id="uptime">0d 0h 0m</span>
+                </div>
+            </div>
+            <nav>
+                <button class="nav-tab active" data-section="home">home</button>
+                <button class="nav-tab" data-section="about">about</button>
+                <button class="nav-tab" data-section="projects">projects</button>
+                <button class="nav-tab" data-section="skills">skills</button>
+                <button class="nav-tab" data-section="experience">experience</button>
+                <button class="nav-tab" data-section="certifications">certifications</button>
+                <button class="nav-tab" data-section="contact">contact</button>
+            </nav>
+        </header>
+
+        <div class="content-wrapper">
+            <main>
+                <!-- Home Section -->
+                <section id="home" class="section active">
+                    <div class="hero">
+                        <h1>Harshada Atul Pandure
+                        </h1>
+                        <div class="subtitle">System Architect | Problem Solver | Security Enthusiast</div>
+                        <div class="description">
+                            A deep thinker with a passion for problem-solving, cybersecurity, and system-level thinking. 
+                            I break down complex problems, explore blockchain technologies, and build intelligent solutions.
+                        </div>
+                        <button class="resume-button" onclick="downloadResume()">Download Resume</button>
+                    </div>
+
+                    <div class="section-content">
+                        <h2 style="color: var(--accent-amber); margin-bottom: 20px;">Quick Stats</h2>
+                        <div class="info-grid">
+                            <div class="info-card">
+                                <h3><i class="fa-solid fa-graduation-cap"></i> Education</h3>
+                                <p>B.E Computer Engineering<br>CGPA: 8.1/10</p>
+                            </div>
+                            <div class="info-card">
+                                <h3><i class="fa-solid fa-bullseye"></i> Core Interests</h3>
+                                <ul>
+                                    <li><i class="fa-solid fa-shield-halved"></i> Cybersecurity</li>
+									<li><i class="fa-solid fa-diagram-project"></i> Data Structures & Algorithms</li>
+									<li><i class="fa-solid fa-link"></i> Blockchain</li>
+                                </ul>
+                            </div>
+                            <div class="info-card">
+                                <h3><i class="fa-solid fa-code"></i> Primary Skills</h3>
+                                <ul>
+                                    <li>Python, Go, Java</li>
+                                    <li>Django, PostgreSQL</li>
+                                    <li>AWS, GCP</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- About Section -->
+                <section id="about" class="section">
+                    <h2 class="section-title"><i class="fa-solid fa-user"></i> About Me</h2>
+                    <div class="section-content">
+                        <p style="margin-bottom: 20px; font-size: 14px; line-height: 1.8;">
+                            I'm a deep thinker and problem solver with a strong foundation in computer science and a burning curiosity about systems. Dip
+                            My journey started with a web devlopment and continued with a B.E in Computer Engineering (CGPA 8.1).
+                        </p>
+                        <p style="margin-bottom: 20px; font-size: 14px; line-height: 1.8;">
+                            What drives me is the intersection of analytical thinking and practical implementation. I love diving into complex problems, 
+                            breaking them down into manageable components, and building elegant solutions. Whether it's optimizing algorithms, 
+                            exploring cybersecurity concepts, or architecting scalable systems, I approach every challenge with curiosity and rigor.
+                        </p>
+                        <h3 style="color: var(--accent-amber); margin: 24px 0 16px;">Personality & Interests</h3>
+                        <div class="info-grid">
+                            <div class="info-card">
+                                <h3>Core Traits</h3>
+                                <ul>
+                                    <li><i class="fa-solid fa-brain"></i> Deep analytical thinker</li>
+									<li><i class="fa-solid fa-puzzle-piece"></i> Problem solver (DSA)</li>
+									<li><i class="fa-solid fa-microchip"></i> Systems mindset</li>
+									<li><i class="fa-solid fa-shield"></i> Cybersecurity enthusiast</li>
+                                </ul>
+                            </div>
+                            <div class="info-card">
+                                <h3>Hobbies</h3>
+                                <ul>
+                                    <li><i class="fa-solid fa-terminal"></i> Problem solving</li>
+									<li><i class="fa-solid fa-lightbulb"></i> Deep thinking</li>
+									<li><i class="fa-solid fa-gamepad"></i> Gaming</li>
+									<li><i class="fa-solid fa-book"></i> Learning</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="section-content">
+                        <h3 style="color: var(--accent-amber); margin-bottom: 16px;">Education</h3>
+                        <div class="info-card" style="margin-bottom: 16px;">
+                            <h3>Bachelor of Engineering - Computer Engineering</h3>
+                            <p>CGPA: 8.1/10</p>
+                        </div>
+                        <div class="info-card">
+                            <h3>Diploma in Computer Technology</h3>
+                            <p>Percentage: 91.90%</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Projects Section -->
+                <section id="projects" class="section">
+                    <h2 class="section-title"><i class="fa-solid fa-diagram-project"></i>Projects</h2>
+                    
+                    <div class="project-item">
+                        <h3>Hand Sign Recognition System</h3>
+                        <p style="color: var(--text-secondary); margin: 10px 0;">
+                            Developed a machine learning and computer vision system for real-time hand sign recognition. 
+                            The system uses advanced CV techniques to identify and classify hand gestures with high accuracy.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-badge"><i class="fa-solid fa-brain"></i> Machine Learning</span>
+							<span class="tech-badge"><i class="fa-solid fa-eye"></i> Computer Vision</span>
+							<span class="tech-badge"><i class="devicon-python-plain"></i> Python</span>
+							<span class="tech-badge"><i class="fa-solid fa-camera"></i> OpenCV</span>
+                        </div>
+                    </div>
+
+                    <div class="project-item">
+                        <h3>River Water Monitoring System</h3>
+                        <p style="color: var(--text-secondary); margin: 10px 0;">
+                            Built an IoT-based monitoring system for tracking water quality parameters in rivers. 
+                            The system collects, analyzes, and visualizes environmental data for water quality assessment.
+                        </p>
+                        <div class="project-tech">
+							<span class="tech-badge"><i class="fa-solid fa-microchip"></i> IoT</span>
+							<span class="tech-badge"><i class="fa-solid fa-gauge-high"></i> Sensors</span>
+							<span class="tech-badge"><i class="fa-solid fa-chart-line"></i> Data Analysis</span>
+							<span class="tech-badge"><i class="fa-solid fa-desktop"></i> Monitoring</span>
+						</div>
+                    </div>
+
+                    <div class="section-content" style="margin-top: 24px;">
+                        <h3 style="color: var(--accent-amber); margin-bottom: 12px;">Additional Explorations</h3>
+                        <ul style="list-style: none; padding: 0;">
+                            <li style="margin-bottom: 8px; color: var(--text-secondary);">
+                                <span style="color: var(--accent-amber);">→</span> Blockchain technology research and implementation
+                            </li>
+                            <li style="margin-bottom: 8px; color: var(--text-secondary);">
+                                <span style="color: var(--accent-amber);">→</span> Cybersecurity tools and penetration testing
+                            </li>
+                            <li style="margin-bottom: 8px; color: var(--text-secondary);">
+                                <span style="color: var(--accent-amber);">→</span> Algorithm optimization and competitive programming
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Skills Section -->
+                <section id="skills" class="section">
+                    <h2 class="section-title"><i class="fa-solid fa-screwdriver-wrench"></i> Skills & Technologies</h2>
+                    
+                    <div class="section-content">
+                        <div class="skill-category">
+                            <h3>Programming Languages</h3>
+                            <div class="skill-tags">
+                                <span class="skill-tag"><i class="devicon-c-plain"></i> C</span>
+								<span class="skill-tag"><i class="devicon-cplusplus-plain"></i> C++</span>
+								<span class="skill-tag"><i class="devicon-java-plain"></i> Java</span>
+								<span class="skill-tag"><i class="devicon-go-original-wordmark"></i> Go</span>
+								<span class="skill-tag"><i class="devicon-python-plain"></i> Python</span>
+								<span class="skill-tag"><i class="devicon-bash-plain"></i> Bash</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-category">
+                            <h3>Backend Development</h3>
+                            <div class="skill-tags">
+		                        <span class="skill-tag"><i class="devicon-django-plain"></i> Django</span>
+								<span class="skill-tag"><i class="fa-solid fa-plug"></i> REST APIs</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-category">
+                            <h3>Databases</h3>
+                            <div class="skill-tags">
+                                <span class="skill-tag"><i class="devicon-mysql-plain"></i> MySQL</span>
+								<span class="skill-tag"><i class="devicon-postgresql-plain"></i> PostgreSQL</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-category">
+                            <h3>Cloud & DevOps</h3>
+                            <div class="skill-tags">
+                                <span class="skill-tag"><i class="devicon-amazonwebservices-original"></i> AWS</span>
+								<span class="skill-tag"><i class="devicon-googlecloud-plain"></i> GCP</span>
+								<span class="skill-tag"><i class="devicon-docker-plain"></i> Docker</span>
+								<span class="skill-tag"><i class="devicon-git-plain"></i> Git</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-category">
+                            <h3>Security & Networking</h3>
+                            <div class="skill-tags">
+                                <span class="skill-tag"><i class="fa-solid fa-network-wired"></i> Networking</span>
+								<span class="skill-tag"><i class="fa-solid fa-shield-halved"></i> Penetration Testing</span>
+								<span class="skill-tag"><i class="fa-solid fa-magnifying-glass"></i> Nmap</span>
+								<span class="skill-tag"><i class="fa-solid fa-wave-square"></i> Wireshark</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-category">
+                            <h3>Development Tools</h3>
+                            <div class="skill-tags">
+								<span class="skill-tag"><i class="devicon-postman-plain"></i> Postman</span>
+								<span class="skill-tag"><i class="devicon-git-plain"></i> Git</span>
+								<span class="skill-tag"><i class="devicon-linux-plain"></i> Linux</span>
+							</div>
+                        </div>
+
+                        <div class="skill-category">
+                            <h3>Emerging Technologies</h3>
+                            <div class="skill-tags">
+                                <span class="skill-tag"><i class="fa-solid fa-link"></i> Blockchain</span>
+								<span class="skill-tag"><i class="fa-solid fa-brain"></i> Machine Learning</span>
+								<span class="skill-tag"><i class="fa-solid fa-eye"></i> Computer Vision</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Experience Section -->
+                <section id="experience" class="section">
+                    <h2 class="section-title"><i class="fa-solid fa-briefcase"></i>Experience</h2>
+                    
+                    <div class="project-item">
+                        <h3>Cloud Training & Infrastructure</h3>
+                        <p style="color: var(--text-secondary); margin: 10px 0;">
+                            Gained hands-on experience with Amazon Web Services (AWS) including EC2 instances, S3 storage, 
+                            and Load Balancer configuration. Deployed and hosted multiple websites on cloud infrastructure 
+                            and conducted network simulation exercises.
+                        </p>
+                        <div class="project-tech">
+							<span class="tech-badge"><i class="devicon-amazonwebservices-original"></i> AWS EC2</span>
+							<span class="tech-badge"><i class="fa-solid fa-database"></i> S3</span>
+							<span class="tech-badge"><i class="fa-solid fa-scale-balanced"></i> Load Balancer</span>
+							<span class="tech-badge"><i class="fa-solid fa-cloud"></i> Cloud Hosting</span>
+							<span class="tech-badge"><i class="fa-solid fa-network-wired"></i> Network Simulation</span>
+						</div>
+                    </div>
+
+                    <div class="project-item">
+                        <h3>Web Development Associate</h3>
+                        <p style="color: var(--text-secondary); margin: 10px 0;">
+                            Developed an image CDN (Content Delivery Network) system for optimized content delivery. 
+                            Built comprehensive analytics dashboards using Django and PostgreSQL for data visualization 
+                            and performance tracking.
+                        </p>
+                        <div class="project-tech">
+							<span class="tech-badge"><i class="devicon-django-plain"></i> Django</span>
+							<span class="tech-badge"><i class="devicon-postgresql-plain"></i> PostgreSQL</span>
+							<span class="tech-badge"><i class="fa-solid fa-globe"></i> CDN Architecture</span>
+							<span class="tech-badge"><i class="fa-solid fa-chart-simple"></i> Analytics</span>
+							<span class="tech-badge"><i class="fa-solid fa-table-columns"></i> Dashboard Development</span>
+						</div>
+                    </div>
+                </section>
+
+                <!-- Certifications Section -->
+                <section id="certifications" class="section">
+                    <h2 class="section-title"><i class="fa-solid fa-certificate"></i>Certifications</h2>
+                    
+                    <div class="section-content">
+                        <div class="info-grid">
+                            <div class="info-card">
+                                <h3>Cisco Networking</h3>
+                                <p>Networking fundamentals and protocols</p>
+                            </div>
+                            <div class="info-card">
+                                <h3>Oracle Database</h3>
+                                <p>Database management and SQL</p>
+                            </div>
+                            <div class="info-card">
+                                <h3>Palo Alto Networks</h3>
+                                <p>Cybersecurity and network security</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Contact Section -->
+                <section id="contact" class="section">
+                    <h2 class="section-title"><i class="fa-solid fa-envelope"></i>Get In Touch</h2>
+                    
+                    <div class="section-content">
+                        <p style="margin-bottom: 24px; font-size: 14px; color: var(--text-secondary);">
+                            Interested in discussing technology, cybersecurity, or potential collaborations? 
+                            Feel free to reach out through any of the channels below.
+                        </p>
+                        
+                        <div class="contact-links">
+                            <a href="mailto:vardham1305n@gmail.com" class="contact-link">
+                                <span>📧</span> pandure.ha@gmail.com
+                            </a>
+                            <a href="https://github.com/HarshadaPandure" class="contact-link" target="_blank">
+                                <span>🔗</span> GitHub
+                            </a>
+                            <a href="https://linkedin.com/in/Harshada" class="contact-link" target="_blank">
+                                <span>💼</span> LinkedIn
+                            </a>
+                        </div>
+
+                        <div style="margin-top: 40px;">
+                            <button class="resume-button" onclick="downloadResume()">Download Resume (PDF)</button>
+                        </div>
+                    </div>
+                </section>
+            </main>
+
+            <!-- Terminal -->
+            <div class="terminal-container">
+                <div class="terminal">
+                    <div class="terminal-header">
+                        <div class="terminal-button"></div>
+                        <div class="terminal-button"></div>
+                        <div class="terminal-button"></div>
+                        <div class="terminal-title">Harshada@PortOS:~</div>
+                    </div>
+                    <div class="terminal-body" id="terminal-output">
+                        <div class="terminal-line">
+                            <span class="terminal-success">Welcome to PortOS Terminal v1.0</span>
+                        </div>
+                        <div class="terminal-line">
+                            <span class="terminal-output">Type 'help' to see available commands.</span>
+                        </div>
+                        <div class="terminal-line" style="margin-top: 12px;">
+                            <span class="terminal-prompt">Harshada@PortOS</span>:<span class="terminal-user">~</span>$<span class="cursor"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
